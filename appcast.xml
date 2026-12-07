@@ -3,5 +3,14 @@
   <channel>
     <title>Boring Notch Canopy</title>
     <language>fr</language>
+    <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Mon, 07 Dec 2026 04:15:11 GMT</pubDate>
+      <sparkle:version>20261207.0414</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Première version de Boring Notch Canopy</li><li>Musique avec paroles synchronisées, aussi sur l&#x27;écran verrouillé</li><li>Réunions avec bouton Rejoindre, minuteur et Pomodoro, sortie audio en un clic</li><li>Historique du presse-papiers</li><li>Réglages entièrement en français</li><li>Mises à jour automatiques</li></ul>]]></description>
+      <enclosure url="https://github.com/EDOUARD745/notchcanopy-releases/releases/download/v1.0.0/Boring-Notch-Canopy-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="okfAP+7XS73lw1vuv8YrP5XIYivbUPJFNbbe6sDDGUmj1IzEMtnzyACrw2A1lQ++8yqmslZtybeI1qlyvIlVDQ==" length="9190644" />
+    </item>
   </channel>
 </rss>
