@@ -45,8 +45,14 @@ mises à jour…**
 
 ## Vos données
 
-Pas de compte, pas de publicité, pas de suivi : tout reste sur votre Mac. L'app
-ne contacte que LRCLIB (paroles), Open-Meteo (météo) et GitHub (mises à jour).
+Pas de compte, pas de publicité, pas de suivi. L'app contacte seulement :
+
+- LRCLIB, avec le titre et l'artiste, pour les paroles ;
+- Open-Meteo, avec votre ville ou votre position, pour la météo ;
+- votre service de musique, pour les pochettes ;
+- GitHub, pour les mises à jour ;
+- LottieFiles, ou l'adresse de votre choix, si vous remplacez le visualiseur par
+  une animation.
 
 ## Désinstaller
 
