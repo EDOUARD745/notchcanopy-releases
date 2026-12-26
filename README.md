@@ -23,9 +23,6 @@ Apple (M1 ou plus récent), macOS 14 ou plus récent.
 1. Téléchargez le fichier `.dmg` (section « Assets » de la
    [dernière version](../../releases/latest)) et ouvrez-le.
 2. Faites glisser l'app dans **Applications**, puis ouvrez-la.
-3. La première ouverture est bloquée, car l'app n'est pas validée par Apple.
-   Ouvrez **Réglages Système → Confidentialité et sécurité**, cliquez sur
-   **Ouvrir quand même** et confirmez. C'est à faire une seule fois.
 
 Chaque fonction demande son autorisation la première fois qu'elle sert
 (calendriers, Bluetooth, presse-papiers…). Pour le presse-papiers, choisissez
@@ -45,8 +42,10 @@ mises à jour…**
 
 ## Vos données
 
-Pas de compte, pas de publicité, pas de suivi : tout reste sur votre Mac. L'app
-ne contacte que LRCLIB (paroles), Open-Meteo (météo) et GitHub (mises à jour).
+Pas de compte, pas de publicité, pas de suivi. L'app contacte seulement LRCLIB
+(titre et artiste, pour les paroles), Open-Meteo (ville ou position, pour la
+météo), GitHub (mises à jour), le service de musique (pochettes) et l'adresse
+d'une animation Lottie si vous en ajoutez une.
 
 ## Désinstaller
 
