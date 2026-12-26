@@ -23,9 +23,8 @@ Apple (M1 ou plus récent), macOS 14 ou plus récent.
 1. Téléchargez le fichier `.dmg` (section « Assets » de la
    [dernière version](../../releases/latest)) et ouvrez-le.
 2. Faites glisser l'app dans **Applications**, puis ouvrez-la.
-3. La première ouverture est bloquée, car l'app n'est pas validée par Apple.
-   Ouvrez **Réglages Système → Confidentialité et sécurité**, cliquez sur
-   **Ouvrir quand même** et confirmez. C'est à faire une seule fois.
+3. L'app est signée et validée par Apple. À la première ouverture, macOS demande
+   seulement de confirmer.
 
 Chaque fonction demande son autorisation la première fois qu'elle sert
 (calendriers, Bluetooth, presse-papiers…). Pour le presse-papiers, choisissez
